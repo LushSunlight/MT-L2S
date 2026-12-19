@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "If you use MT-L2S in research, please cite the paper below."
 type: software
 title: "MT-L2S"
+repository-code: "https://github.com/LushSunlight/MT-L2S"
 authors:
   - family-names: Ding
     given-names: Jiayuan
@@ -20,7 +21,19 @@ preferred-citation:
       given-names: Zhiguang
     - family-names: Gong
       given-names: Yue-Jiao
+  collection-title: "Proceedings of the 33rd ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.1 (KDD '27)"
   conference:
-    name: "SIGKDD 2027 Research Track"
+    name: "33rd ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD '27)"
+    city: "San Jose"
+    region: "CA"
+    country: US
+  publisher:
+    name: "Association for Computing Machinery"
+    city: "New York"
+    region: "NY"
+    country: US
   year: 2027
-  url: "https://openreview.net/forum?id=G0neqyt8zh"
+  month: 8
+  isbn: "979-8-4007-3134-1"
+  doi: "10.1145/3862868.3871298"
+  url: "https://doi.org/10.1145/3862868.3871298"

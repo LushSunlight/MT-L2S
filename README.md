@@ -15,24 +15,6 @@ This repository contains the official PyTorch implementation of **MT-L2S**, the 
 
 We provide pretrained checkpoints for **50 and 100 customers** ($N=50$ and $N=100$), along with the fixed validation/test datasets and classical solver reference routes (HGS-PyVRP and OR-Tools) across all **16 VRP variants**. For methodological details, please refer to our [SIGKDD 2027 Research Track paper](https://openreview.net/forum?id=G0neqyt8zh).
 
-<details>
-<summary><strong>Cite MT-L2S</strong></summary>
-
-```bibtex
-@inproceedings{ding2027mtl2s,
-  title     = {Towards Foundation Search Models for Routing Problems: A Constraint-Handling Perspective},
-  author    = {Ding, Jiayuan and Bi, Jieyi and Ma, Yining and Cao, Zhiguang and Gong, Yue-Jiao},
-  booktitle = {SIGKDD 2027 Research Track},
-  year      = {2027},
-  note      = {Accepted},
-  url       = {https://openreview.net/forum?id=G0neqyt8zh}
-}
-```
-
-[Machine-readable citation](CITATION.cff)
-
-</details>
-
 ## Overview
 
 <p align="center">
@@ -137,6 +119,28 @@ Training starts only when you execute the command it prints. It also needs a wor
 Each aggregate file concatenates the 16 variant files (generated with seed `6666`). For a strictly feasible validation reference at tolerance `1e-5`, use OR-Tools. The default test gap uses the bundled HGS-PyVRP costs; the paper’s rounded reference means are separate and are not bundled. See the [asset guide](assets/README.md) for file paths and how to read the stored routes and costs.
 
 </details>
+
+## Citation
+
+If you find this repository or paper helpful, please cite:
+
+```bibtex
+@inproceedings{ding2027mtl2s,
+  title     = {Towards Foundation Search Models for Routing Problems: A Constraint-Handling Perspective},
+  author    = {Ding, Jiayuan and Bi, Jieyi and Ma, Yining and Cao, Zhiguang and Gong, Yue-Jiao},
+  booktitle = {Proceedings of the 33rd ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.1 (KDD '27)},
+  year      = {2027},
+  month     = aug,
+  publisher = {Association for Computing Machinery},
+  address   = {New York, NY, USA},
+  location  = {San Jose, CA, USA},
+  isbn      = {979-8-4007-3134-1/2027/08},
+  doi       = {10.1145/3862868.3871298},
+  url       = {https://doi.org/10.1145/3862868.3871298}
+}
+```
+
+A machine-readable citation is also provided in [CITATION.cff](CITATION.cff).
 
 ## Acknowledgments and license
 
